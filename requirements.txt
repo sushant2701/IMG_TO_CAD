@@ -1,0 +1,11 @@
+# Railway PDF to CAD replica dependencies (pinned exact versions)
+pymupdf==1.28.2
+ezdxf==1.4.4
+opencv-python==5.0.0.93
+scikit-image==0.26.0
+numpy==2.3.5
+pillow==13.0.0
+pytesseract==0.3.13
+shapely==2.1.2
+rapidocr_onnxruntime==1.4.4
+onnxruntime==1.31.1

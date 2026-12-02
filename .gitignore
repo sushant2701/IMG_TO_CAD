@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Drawing inputs & CAD build outputs (large binary/raster files)
+input/
+out/
+cache/
+*.dxf
+*.dwg
+
+# OS & editor junk
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
